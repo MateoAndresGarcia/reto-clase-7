@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formularios</title>
+    <style>
+        body{
+            background-color: aqua;
+        }
+        .Contacto{
+            max-width: 600px;
+            background-color: aliceblue;
+            border-radius: 15px;
+            padding: 15px;
+            margin: auto;
+            box-shadow: 0 4px 4px orangered;
+        }
+        h1{
+            color: blue;
+            text-align: center;
+            font-size: 35px;
+        }
+        p{
+            text-align: center;
+            color: blue;
+        }
+        .Campo{
+            margin-bottom: 9px;
+
+        }
+        form .Campo label{
+            display: block;
+            margin-bottom: 9px;
+            font-weight: bold;
+        }
+        form .Campo input{
+            width: 90%;
+            padding: 9px;
+            font-weight: 700;
+            border-radius: 10px;
+
+        }
+        form .Campo textarea{
+            width: 90%;
+            padding: 9px;
+            border-radius: 10px;
+            border: 2px solid blue;
+            text-align: center;
+        } 
+        form .Campo textarea{
+            resize: vertical;
+            min-height: 100px;
+        }
+        form .dt{
+            text-align: center;
+    
+        }
+        form button{
+            background-color: blue;
+            color: aliceblue;
+            padding: 9px;
+            border-radius: 10px;
+            width: 100%;
+            margin-bottom: 5px;
+            display: block;
+        }
+        form button:hover{
+            background-color: black;
+            cursor: pointer;
+        }
+        .Registro{
+            background-color: gray;
+            max-width: 400px;
+            border-radius: 6px;
+            padding: 15px;
+            margin: 20px;
+        }
+        h2{
+            text-align: center;
+            color: orangered;
+            font-size: 35px;
+        }
+        form .Eso input {
+            color: aqua;
+
+        }
+
+       </style>
+</head>
+<body>
+    <main>
+        <section class="Contacto">
+            <h1>Contactenos</h1>
+            <p><strong>¿Tienes alguna pregunta o inquietud? completa el siguiente formulario y nos pondremos en contacto contigo <u>lo antes posible</u></strong></p>
+            <form action="respuesta.html" method="post">
+                <div class="Campo">
+                    <label for="Nombre">Nombre completo</label>
+                    <input type="text" id="Nombre" name="Nombre" placeholder="Esciba su nombre aqui" required>
+                </div>
+                <div class="Campo">
+                    <label for="Correo">Correo electronico</label>
+                    <input type="email" id="Correo" name="Correo" placeholder="Ingrese su email" required>
+                </div>
+                <div class="Campo">
+                    <label for="Telefono">Telefono</label>
+                    <input type="Tel" id="Telefono" name="Telefono" placeholder="Ingrese su numero de telefono" required>
+                </div>
+                <div class="Campo">
+                    <label for="Mensaje">Mensaje</label>
+                    <textarea name="Mensaje" id="Mensaje" placeholder="Escriba su mensaje o inquietud"required></textarea>
+                </div>
+                <div class="dt">
+                    <button type="submit">Enviar</button>
+                    <button type="reset">Limpiar</button>
+                </div>
+
+            </form>
+        </section>
+        <section class="Registro">
+            <h2>Ingrese</h2>
+            <p><b>Por favor inicie sesión</b></p>
+            <form action="Inicio.html" method="Post"></form>
+            <div class="Eso">
+                    <label for="Codigo">Ingrese su codigo</label>
+                    <input type="text" id="Codigo" name="Codigo" placeholder="Escriba su codigo aqui" required>
+                </div>
+                <div class="Eso">
+                    <label for="Contraseña">Ingrese su contraseña</label>
+                    <input type="Password" id="Contraseña" name="Contraseña" placeholder="Esciba su nombre contraseña aqui" required>
+                </div>
+                 <div class="rt">
+                    <button type="submit">Enviar</button>
+                    <button type="reset">Limpiar</button>
+                </div>
+
+
+        </section>
+    </main>
+    
+</body>
+</html>
